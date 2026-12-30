@@ -23,7 +23,7 @@ Sistem ini dibangun dengan **HTML, CSS, JavaScript, dan PHP berbasis class** (au
 | | |
 |---|---|
 | Video presentasi (YouTube) | https://youtu.be/ebMsK38mpRU |
-| Repository | _(isi tautan repository GitHub)_ |
+| Repository | https://github.com/Abdillah-irawan/PW_B07_SISTEM-ABSENSI-MAHASISWA.git |
 
 ## Anggota Kelompok
 
