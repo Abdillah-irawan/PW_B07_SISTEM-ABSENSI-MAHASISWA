@@ -22,7 +22,7 @@ Sistem ini dibangun dengan **HTML, CSS, JavaScript, dan PHP berbasis class** (au
 
 | | |
 |---|---|
-| Video presentasi (YouTube) | _(isi tautan video YouTube)_ |
+| Video presentasi (YouTube) | https://youtu.be/ebMsK38mpRU |
 | Laporan UAS | [`dokumen/PW_B07_Sistem-Absensi-Mahasiswa.pdf`](dokumen/PW_B07_Sistem-Absensi-Mahasiswa.pdf) |
 | Repository | _(isi tautan repository GitHub)_ |
 
